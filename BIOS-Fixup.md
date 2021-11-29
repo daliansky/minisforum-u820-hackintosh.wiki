@@ -10,7 +10,7 @@
 - 使用磁盘工具，创建一个 `EFI` 分区
 - 挂载 `EFI` 分区
 - 将[盲刷BIOS](https://github.com/daliansky/minisforum-u820-hackintosh/tree/main/BIOS/%E7%9B%B2%E5%88%B7BIOS) 复制进挂载的 `EFI` 分区里
-- 卸载 `EFI` 分区
+- 卸载 `EFI` 分区，关机，断开电源，取下磁盘
 - 将该磁盘接到 `minisforum U820` 机器上
 
 ### 盲刷 `BIOS`
